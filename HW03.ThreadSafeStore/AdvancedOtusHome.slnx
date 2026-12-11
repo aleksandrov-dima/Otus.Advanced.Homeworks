@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="AdvancedOtusHome.Tests/AdvancedOtusHome.Tests.csproj" />
+  <Project Path="AdvancedOtusHome/AdvancedOtusHome.csproj" />
+</Solution>
